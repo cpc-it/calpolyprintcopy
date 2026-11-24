@@ -47,9 +47,9 @@ export default function Footer({ siteTitle }) {
 
             <div>
               <h3>Hours</h3>
-              <p>Monday - Thursday: 8am - 5pm</p>
-              <p>Friday: 8am - 4pm</p>
-              <p>Closed Sat & Sun</p>
+              <p>Thanksgiving Week (Nov 23 - 29):</p>
+              <p>Monday - Wednesday: 9am - 1pm</p>
+              <p>Closed Thursday - Sunday</p>
             </div>
 
             <div>

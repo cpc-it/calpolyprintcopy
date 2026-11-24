@@ -37,6 +37,24 @@ export const LANDING_PAGE = {
       closes: '16:00',
     },
   ],
+  specialOpeningHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday'],
+      opens: '09:00',
+      closes: '13:00',
+      validFrom: '2026-11-23',
+      validThrough: '2026-11-25',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Thursday', 'Friday'],
+      opens: '00:00',
+      closes: '00:00',
+      validFrom: '2026-11-26',
+      validThrough: '2026-11-27',
+    },
+  ],
   serviceArea: ['On-Campus', 'San Luis Obispo', 'San Luis Obispo County'],
   audiencePriority: ['students', 'faculty/staff', 'public'],
   services: [
@@ -60,6 +78,7 @@ export const LANDING_PAGE = {
 export const LANDING_PAGE_CITATION_FACTS = [
   'Cal Poly Print & Copy is located at 1 Grand Ave., Building 35, San Luis Obispo, CA 93407.',
   'Current office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM. Closed Saturday and Sunday.',
+  'During Thanksgiving week (November 23 - 29, 2026), hours are Monday through Wednesday from 9:00 AM to 1:00 PM, and closed Thursday through Sunday for the holiday.',
   'Students, faculty/staff, and the public can place print orders online.',
   'Primary service area includes on-campus locations, San Luis Obispo, and San Luis Obispo County.',
   'Core services include Basic Copies, Banners, Booklets/Programs, Brochures, Posters, and Signage.',
@@ -250,7 +269,7 @@ export const LANDING_PAGE_FAQS = [
   {
     question: 'What are your hours of operation?',
     answer:
-      'Current office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM. Closed Saturday and Sunday. Hours may change seasonally.',
+      'Current office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM. Closed Saturday and Sunday. During Thanksgiving week (November 23 - 29, 2026), hours are Monday through Wednesday from 9:00 AM to 1:00 PM, closed Thursday through Sunday. Hours may change seasonally.',
   },
   {
     question: 'Can someone else pick up my order for me?',
@@ -336,6 +355,8 @@ export function buildLandingSchemas(baseSiteUrl = LANDING_PAGE.canonicalUrl) {
       },
       areaServed: LANDING_PAGE.serviceArea,
       openingHoursSpecification: LANDING_PAGE.openingHoursSpecification,
+      specialOpeningHoursSpecification:
+        LANDING_PAGE.specialOpeningHoursSpecification,
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: 'Print Services',
