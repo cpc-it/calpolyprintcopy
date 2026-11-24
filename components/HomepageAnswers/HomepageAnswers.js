@@ -146,7 +146,7 @@ export default function HomepageAnswers() {
               </p>
               <p>Phone: <a href="tel:8057562399">805-756-2399</a></p>
               <p>Location: Building 35, Room 112</p>
-              <p>Hours (Thanksgiving Week, Nov 23 - 29): Monday - Wednesday, 9 a.m. - 1 p.m. <br/> Closed Thursday - Sunday for the holiday</p>
+              <p>Hours (Thanksgiving Week, Nov 23 - 29): Monday - Tuesday, 9 a.m. - 1 p.m. <br/> Closed Wednesday - Sunday for the holiday</p>
             </div>
           </div>
         </div>
