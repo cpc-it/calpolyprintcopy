@@ -10,6 +10,7 @@ import Header from './Header';
 import HomepageWelcome from './HomepageWelcome';
 import HomepageHero from './HomepageHero';
 import HomepageOrderCta from './HomepageOrderCta';
+import HomepagePromoBanner from './HomepagePromoBanner/HomepagePromoBanner';
 import HomepageWhatCanPrint from './HomepageWhatCanPrint';
 import HomepageAnswers from './HomepageAnswers/HomepageAnswers';
 import HomepageSurveyPopup from './HomepageSurveyPopup';
@@ -40,6 +41,7 @@ export {
   HomepageWelcome,
   HomepageHero,
   HomepageOrderCta,
+  HomepagePromoBanner,
   HomepageWhatCanPrint,
   HomepageAnswers,
   HomepageSurveyPopup,

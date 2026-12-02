@@ -6,6 +6,7 @@ import {
   Main,
   HomepageWelcome,
   HomepageHero,
+  HomepagePromoBanner,
   HomepageOrderCta,
   HomepageWhatCanPrint,
   HomepageAnswers,
@@ -63,6 +64,7 @@ export default function Component() {
       />
 
       <HomepageHero />
+      <HomepagePromoBanner />
 
       <Main className={styles.home}>
         {/* <EntryHeader image={mainBanner} /> */}
