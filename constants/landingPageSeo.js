@@ -37,6 +37,36 @@ export const LANDING_PAGE = {
       closes: '16:00',
     },
   ],
+  specialOpeningHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      opens: '09:00',
+      closes: '13:00',
+      validFrom: '2026-12-22',
+      validThrough: '2026-12-23',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      opens: '00:00',
+      closes: '00:00',
+      validFrom: '2026-12-24',
+      validThrough: '2027-01-04',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      opens: '09:00',
+      closes: '13:00',
+      validFrom: '2027-01-05',
+      validThrough: '2027-01-08',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      opens: '09:00',
+      closes: '13:00',
+      validFrom: '2027-01-12',
+      validThrough: '2027-01-15',
+    },
+  ],
   serviceArea: ['On-Campus', 'San Luis Obispo', 'San Luis Obispo County'],
   audiencePriority: ['students', 'faculty/staff', 'public'],
   services: [
@@ -59,7 +89,8 @@ export const LANDING_PAGE = {
 
 export const LANDING_PAGE_CITATION_FACTS = [
   'Cal Poly Print & Copy is located at 1 Grand Ave., Building 35, San Luis Obispo, CA 93407.',
-  'Current office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM. Closed Saturday and Sunday.',
+  'Regular office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM. Closed Saturday and Sunday.',
+  'Holiday break hours: open December 22-23, January 5-8, and January 12-15 from 9:00 AM to 1:00 PM. Closed December 24 through January 4.',
   'Students, faculty/staff, and the public can place print orders online.',
   'Primary service area includes on-campus locations, San Luis Obispo, and San Luis Obispo County.',
   'Core services include Basic Copies, Banners, Booklets/Programs, Brochures, Posters, and Signage.',
@@ -250,7 +281,7 @@ export const LANDING_PAGE_FAQS = [
   {
     question: 'What are your hours of operation?',
     answer:
-      'Current office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM. Closed Saturday and Sunday.',
+      'Regular office hours are Monday through Thursday from 8:00 AM to 5:00 PM, and Friday from 8:00 AM to 4:00 PM, closed Saturday and Sunday. During holiday break, we are open December 22-23, January 5-8, and January 12-15 from 9:00 AM to 1:00 PM, and closed December 24 through January 4.',
   },
   {
     question: 'Can someone else pick up my order for me?',

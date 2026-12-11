@@ -50,6 +50,10 @@ export default function Footer({ siteTitle }) {
               <p>Monday - Thursday: 8am - 5pm</p>
               <p>Friday: 8am - 4pm</p>
               <p>Closed Sat & Sun</p>
+              <h3 style={{marginTop: "20px"}}>Holiday Break Hours</h3>
+              <p>Dec 22 - 23: 9am - 1pm</p>
+              <p>Closed Dec 24 - Jan 4</p>
+              <p>Jan 5 - 8 & Jan 12 - 15: 9am - 1pm</p>
             </div>
 
             <div>

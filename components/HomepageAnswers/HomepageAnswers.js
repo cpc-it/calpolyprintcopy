@@ -147,6 +147,7 @@ export default function HomepageAnswers() {
               <p>Phone: <a href="tel:8057562399">805-756-2399</a></p>
               <p>Location: Building 35, Room 112</p>
               <p>Hours: Monday - Thursday, 8 a.m. - 5 p.m. <br/> Friday, 8 a.m. - 4 p.m. <br/> Closed Sat & Sun</p>
+              <p>Holiday Break Hours: Dec 22 - 23, 9 a.m. - 1 p.m. <br/> Closed Dec 24 - Jan 4 <br/> Jan 5 - 8 &amp; Jan 12 - 15, 9 a.m. - 1 p.m.</p>
             </div>
           </div>
         </div>
